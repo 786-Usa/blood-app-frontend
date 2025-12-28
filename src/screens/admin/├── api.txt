@@ -1,0 +1,28 @@
+├── api
+│   └── api.js
+├── components
+│   ├── Button.js
+│   ├── Loader.js
+│   ├── Sidebar.js
+│   └── SOSAlertModal.js
+├── context
+│   └── AuthContext.js
+├── navigation
+│   └── AppNavigator.js
+├── screens
+│   ├── admin
+│   │   ├── AdminDashboard.js
+│   │   └── ManageUsersScreen.js
+│   ├── auth
+│   │   ├── LoginScreen.js
+│   │   └── RegisterScreen.js
+│   ├── sos
+│   │   ├── CreateSOSScreen.js
+│   │   └── SOSStatusScreen.js
+│   └── user
+│       ├── DonationHistoryScreen.js
+│       ├── EligibilityScreen.js
+│       ├── HomeScreen.js
+│       └── ProfileScreen.js
+└── utils
+    └── socket.js
